@@ -18,6 +18,7 @@
 # Backend AI Team:
 #   - Saurabh Jha                  (@saurabhjhaofficial)
 #   - Viraj Mhadgut                (@virajm7)
+#   - Kuldeep Pandey (Backend Reviewer / Lead) (@hursh26)
 #
 # UI/UX & Frontend Team:
 #   - Siddhi Lakade                (@siddhilakade)
@@ -26,7 +27,7 @@
 # Testing Team:
 #   - Srushtee Talekar             (@srushteetalekar)
 #   - Ahmed Khan                   (@parve1)
-#   - Aastha Sonawane              (@aastha-sonawane)
+#   - Aastha Sonawane              (@Aastha2005)
 #
 # GitHub & Documentation Team:
 #   - Kuldeep Pandey               (@hursh26)
@@ -53,7 +54,7 @@
 # ------------------------------------------------------------------------------
 # 4. Testing & Quality Assurance
 # ------------------------------------------------------------------------------
-/tests/             @srushteetalekar @parve1  # Aastha Sonawane
+/tests/             @srushteetalekar @parve1 @Aastha2005
 
 # ------------------------------------------------------------------------------
 # 5. Documentation & Repository Configurations
